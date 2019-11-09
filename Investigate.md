@@ -6,7 +6,7 @@ Example: [Clock](https://svelte.dev/examples#clock)
 * The clock example has about 42 different magic values to change. 
 * Try them all!
 * Examples: 1000 100% #333 0.5 180 0 3 50 48 35 45 6 10
-  * Try doubling or halfing the values.
+  * Try doubling or halving the values.
   * Colors can be coded using 0123456789abcdef. Black=#000 White=#fff
   * Undo with ctrl-z
 
