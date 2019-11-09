@@ -6,5 +6,5 @@ Start coding using the REPL below. Register or lose your code! You can install s
 * [svelte.dev](https://svelte.dev)
 * [REPL](https://svelte.dev/repl) [Read Eval Print Loop](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop)
 * [The Svelte Handbook](https://www.freecodecamp.org/news/the-svelte-handbook/)
-* [Many Shortcuts](https://christernilsson.github.io/Lab/2019/104-Svelte-Playground/arkiv/017/public/index.html)
+* [Many Shortcuts](https://christernilsson.github.io/Lab/2019/104-Svelte-Playground/arkiv/017/public/index.html) [Code](https://github.com/ChristerNilsson/Lab/tree/master/2019/104-Svelte-Playground/arkiv/017)
 
