@@ -8,4 +8,4 @@ Start coding using the REPL below. Register or lose your code! You can install s
 * [The Svelte Handbook](https://www.freecodecamp.org/news/the-svelte-handbook/)
 * [Many Shortcuts 20](https://christernilsson.github.io/Lab/2019/104-Svelte-Playground/arkiv/017/public/index.html) [Code](https://github.com/ChristerNilsson/Lab/tree/master/2019/104-Svelte-Playground/arkiv/017)
 * [Many Shortcuts 10](https://svelte.dev/repl/95834c4a502e41298c02a29623f949db?version=3.12.1)
-* [Complexities in Absurdum](https://christernilsson.github.io/Lab/2019/104-Svelte-Playground/arkiv/018/public/index.html")
+* [Complexities in Absurdum](https://christernilsson.github.io/Lab/2019/104-Svelte-Playground/arkiv/018/public/index.html)
