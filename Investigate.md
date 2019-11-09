@@ -6,5 +6,6 @@ To find out the inner workings of a program, change every value you can find. E.
 
 Some modification suggestions:
 * use range where applicable
+* make the minute hand jump every minute. Remove the smoothness.
 * make the second hand move smooth. No jumps.
-* Show 5x5 clocks instead
+* show 5x5 clocks instead of one.
