@@ -1,7 +1,7 @@
 # Svelte pages
 
 I'm putting useful Svelte information here.
-Start coding using the REPL below. You can install svelte later, if you want.
+Start coding using the REPL below. Register or lose your code! You can install svelte later, if you want.
 
 * [svelte.dev](https://svelte.dev)
 * [REPL](https://svelte.dev/repl) [Read Eval Print Loop](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop)
