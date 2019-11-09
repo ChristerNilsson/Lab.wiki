@@ -3,6 +3,7 @@
 Example: [Clock](https://svelte.dev/examples#clock)
 
 To find out the inner workings of a program, change every value you can find. E.g. colors and sizes. This way you will get a feeling for how the program is constructed. The clock example has about 42 different magic values to change. Try them all!
+Examples: 1000 100% #333 0.5 180 0 3 50 48 35 45 6 10
 
 Some modification suggestions:
 * use range where applicable
