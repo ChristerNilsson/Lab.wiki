@@ -1,5 +1,3 @@
-# Investigate
-
 Example: [Clock](https://svelte.dev/examples#clock)
 
 * To find out the inner workings of a program, change every value you can find. 
