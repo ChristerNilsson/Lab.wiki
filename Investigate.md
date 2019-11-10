@@ -4,7 +4,7 @@ Example: [Clock](https://svelte.dev/examples#clock)
   * E.g. colors and sizes. 
 * This way you will get a feeling for how the program, eh, ticks. 
 * The clock example has about 42 different magic values to change. 
-  * Try them all, one at a time!
+  * Try them all, but only one at a time!
 * Examples: `1000` `100%` `#333` `0.5` `180` `0` `3` `50` `48` `35` `45` `6` `10`
   * Try doubling or halving the values. Make a difference!
   * Colors can be coded using `0123456789abcdef`. Black=`#000` White=`#fff`
