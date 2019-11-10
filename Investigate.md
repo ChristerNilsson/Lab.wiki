@@ -14,7 +14,7 @@ Example: [Clock](https://svelte.dev/examples#clock)
 
 
 Some modification suggestions:
-* use range where applicable
-* make the minute hand jump every minute. Remove the smoothness.
-* make the second hand move smooth. No jumps.
-* show 5x5 clocks instead of one.
+* Use range where applicable
+* Make the minute hand jump every minute. Remove the smoothness.
+* Make the second hand move smooth. No jumps.
+* Show 5x5 clocks instead of one.
