@@ -18,6 +18,7 @@ Some modification suggestions:
 * Use `range` where applicable
 * Make the minute hand *jump* every minute. Remove the smoothness.
 * Make the second hand move *smooth*. No jumps.
+* Add a red [circle](https://images.app.goo.gl/NqbZRZteReAN6SrQ7) on the second hand.
 * Show the time for New York (-6), Stockholm and Tokyo (+8).
 * Make the clock black in the night.
 * Make a mirror clock. Moving counter-clock-wise.
