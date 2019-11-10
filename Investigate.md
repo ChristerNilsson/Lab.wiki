@@ -8,6 +8,8 @@ Example: [Clock](https://svelte.dev/examples#clock)
 * Examples: 1000 100% #333 0.5 180 0 3 50 48 35 45 6 10
   * Try doubling or halving the values. Make a difference!
   * Colors can be coded using 0123456789abcdef. Black=#000 White=#fff
+    * `01234567`
+    * `89abcdef`
   * Undo your changes with ctrl-z
 
 
