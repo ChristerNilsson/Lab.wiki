@@ -19,4 +19,4 @@ Some modification suggestions:
 * Use `range` where applicable
 * Make the minute hand *jump* every minute. Remove the smoothness.
 * Make the second hand move *smooth*. No jumps.
-* Show 5x5 clocks instead of one.
+* Show four clocks instead of one.
