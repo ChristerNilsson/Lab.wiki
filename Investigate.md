@@ -11,6 +11,7 @@ Example: [Clock](https://svelte.dev/examples#clock)
   * Colors can be coded using `0123456789abcdef`. Black=`#000` White=`#fff`
     * `01234567` Add 8
     * `89abcdef` Subtract 8
+    * `white` may be changed to `yellow`
   * Undo your changes with ctrl-z
 
 
