@@ -2,7 +2,7 @@ Example: [Clock](https://svelte.dev/examples#clock)
 
 * To find out the inner workings of a program, change every magic value you can find. 
   * E.g. colors and sizes. 
-* This way you will get a feeling for how the program is constructed. 
+* This way you will get a feeling for how the program, eh, ticks. 
 * The clock example has about 42 different magic values to change. 
   * Try them all, one at a time!
 * Examples: `1000` `100%` `#333` `0.5` `180` `0` `3` `50` `48` `35` `45` `6` `10`
