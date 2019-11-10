@@ -18,4 +18,4 @@ Some modification suggestions:
 * Use `range` where applicable
 * Make the minute hand *jump* every minute. Remove the smoothness.
 * Make the second hand move *smooth*. No jumps.
-* Show the time for New York, Stockholm and Tokyo.
+* Show the time for New York (-6), Stockholm and Tokyo (+8).
