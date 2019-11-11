@@ -27,4 +27,4 @@ Try to make the left number equal to the right number!
 * SUB Number to Subtract with (0)
 
 Example:
-https://github.com/ChristerNilsson/Lab/tree/master/2019/104-Svelte-Playground/arkiv/017/public?SHUFFLE=0&MAX=100&N=3&M=10&ADD=3&MUL=3&DIV=3
+https://christernilsson.github.io/Lab/2019/104-Svelte-Playground/arkiv/017/public?SHUFFLE=0&MAX=100&N=3&M=10&ADD=3&MUL=3&DIV=3
