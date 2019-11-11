@@ -16,6 +16,7 @@ Try to make the left number equal to the right number!
 * r Reset to original values
 
 ## URL parameters
+Numbers within parentheses are default.
 
 * M Maximum number of operations in a exercise (3)
 * N Number of exercises (24)
