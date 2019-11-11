@@ -21,7 +21,7 @@ Numbers within parentheses are default.
 * M = Maximum number of operations in a exercise (3)
 * N = Number of exercises (24)
 * MAX = Highest possible target (20)
-* SHUFFLE = 0: Easiest exercises first 1: Random Order 
+* SHUFFLE = 0: Easiest exercises first (1): Random Order 
 * ADD = Number to Add with (2)
 * MUL = Number to Multiply with (2)
 * DIV = Number to Divide with (2)
