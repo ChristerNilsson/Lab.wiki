@@ -8,7 +8,7 @@
   * Svelte 4
   * React 13
 
-* sloc
+* Lines Of Code
   * Svelte 41 = 27 + 7 + 7
   * React 321 = 18 + 66 + 12 + 60 + 55 + 22 + 49 + 21 + 18
 
