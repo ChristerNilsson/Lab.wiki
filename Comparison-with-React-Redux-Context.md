@@ -1,7 +1,7 @@
 I think Svelte is going to win this war. Hands down.
 
 * [Svelte](https://github.com/ChristerNilsson/svelte-projects/tree/022)
-  * [Try it!](https://christernilsson.github.io/svelte-projects/tree/022/public)
+  * [Try it!](https://christernilsson.github.io/svelte-projects/tree/022/public/index.html)
 * [React](https://github.com/academind/react-redux-vs-context/tree/context) Change branch!
   * [Youtube](https://www.youtube.com/watch?v=OvM4hIxrqAw)
   * [Redux](https://academind.com/learn/react/redux-vs-context-api/)
