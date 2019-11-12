@@ -36,8 +36,8 @@
   * React [12](https://github.com/academind/react-redux-vs-context/blob/57538308f97053d7093fcf457d0bb5d6900f001c/src/pages/Products.js#L28)
 
 * Lines Of Code
-  * 47 Svelte 
-    * 27 App.svelte
+  * 44 Svelte 
+    * 24 App.svelte
     *  7 Product.svelte
     *  7 Item.svelte
     *  6 main.js 
