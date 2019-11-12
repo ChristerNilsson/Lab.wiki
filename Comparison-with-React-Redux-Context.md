@@ -53,7 +53,7 @@
     * 18 index.js
 
 ## Hooks
-* delete these keywords: class/extends/this/Component 
+* delete these keywords: class/extends/this/Component render
 * add these keywords: useContext useEffect Hooks useState useReducer
 * Classes are replaced with functions, mainly
 * [Youtube](https://www.youtube.com/watch?time_continue=12&v=R_7XRX7nLsw&feature=emb_logo)
