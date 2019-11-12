@@ -32,7 +32,7 @@
 
 * Max indentation level
   * Svelte 4
-  * React 13
+  * React [13](https://github.com/academind/react-redux-vs-context/blob/57538308f97053d7093fcf457d0bb5d6900f001c/src/pages/Products.js#L28)
 
 * Lines Of Code
   * 47 Svelte 
