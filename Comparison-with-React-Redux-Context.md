@@ -1,5 +1,5 @@
-* [React](https://github.com/academind/react-redux-vs-context/tree/context)
 * [Svelte](https://github.com/ChristerNilsson/Lab/tree/master/2019/104-Svelte-Playground/arkiv/022)
+* [React](https://github.com/academind/react-redux-vs-context/tree/context)
 
 * Keywords used by Svelte: 
   * Object 
