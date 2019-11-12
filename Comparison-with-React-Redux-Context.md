@@ -12,22 +12,17 @@
 * Keywords used by React: 
   * React 
   * Component 
-  * class 
-  * extends 
+  * class extends this static
   * findIndex 
-  * push 
+  * push splice
   * setState 
-  * this
-  * splice 
   * onclick
   * render 
   * createContext 
-  * export 
-  * default 
-  * static 
+  * export default
   * componentDidMount 
   * Fragment 
-  * map 
+  * map reduce
   * bind 
   * dispatch 
   * context
