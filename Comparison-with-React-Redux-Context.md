@@ -19,6 +19,7 @@
   * setState 
   * this
   * splice 
+  * onclick
   * render 
   * createContext 
   * export 
