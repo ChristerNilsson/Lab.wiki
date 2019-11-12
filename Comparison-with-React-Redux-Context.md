@@ -53,10 +53,11 @@
     * 21 App.js
     * 18 index.js
 
-## Hooks
+## Context-Hooks
 * delete these keywords: class/extends/this/Component render
 * add these keywords: useContext useEffect Hooks useState useReducer
 * Classes are replaced with functions, mainly
 * This reduces the maximum indentation level from 12 to 11.
+* 330 lines of code
 * [Youtube](https://www.youtube.com/watch?time_continue=12&v=R_7XRX7nLsw&feature=emb_logo)
 
