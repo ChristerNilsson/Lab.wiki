@@ -32,7 +32,7 @@
   * context
 
 * Max indentation level
-  * Svelte 4
+  * Svelte [4](https://github.com/ChristerNilsson/Lab/blob/4ffb68e9c148ee1f5f9bbd0c05da9d71a71763d6/2019/104-Svelte-Playground/arkiv/022/src/App.svelte#L34)
   * React [12](https://github.com/academind/react-redux-vs-context/blob/57538308f97053d7093fcf457d0bb5d6900f001c/src/pages/Products.js#L28)
 
 * Lines Of Code
