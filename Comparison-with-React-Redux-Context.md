@@ -1,8 +1,35 @@
 * [React](https://github.com/academind/react-redux-vs-context/tree/context)
 * [Svelte](https://github.com/ChristerNilsson/Lab/tree/master/2019/104-Svelte-Playground/arkiv/022)
 
-* Keywords used by Svelte: Object values reduce keys on:click keys $
-* Keywords used by React: React Component class extends findIndex push setState this splice render createContext export default static componentDidMount Fragment map bind dispatch context
+* Keywords used by Svelte: 
+  * Object 
+  * values 
+  * keys 
+  * reduce
+  * on:click
+  * $
+
+* Keywords used by React: 
+  * React 
+  * Component 
+  * class 
+  * extends 
+  * findIndex 
+  * push 
+  * setState 
+  * this
+  * splice 
+  * render 
+  * createContext 
+  * export 
+  * default 
+  * static 
+  * componentDidMount 
+  * Fragment 
+  * map 
+  * bind 
+  * dispatch 
+  * context
 
 * Max indentation level
   * Svelte 4
