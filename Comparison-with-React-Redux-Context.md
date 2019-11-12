@@ -36,6 +36,20 @@
   * React 13
 
 * Lines Of Code
-  * Svelte 41 = 27 + 7 + 7
-  * React 321 = 18 + 66 + 12 + 60 + 55 + 22 + 49 + 21 + 18
+  * 47 Svelte 
+    * 27 App.svelte
+    *  7 Product.svelte
+    *  7 Item.svelte
+    *  6 main.js 
+
+  * 321 React 
+    * 18 MainNavigation.js
+    * 66 GlobalState.js
+    * 12 shop-context.js
+    * 60 Cart.js
+    * 55 Products.js
+    * 22 actions.js
+    * 49 reducers.js
+    * 21 App.js
+    * 18 index.js
 
