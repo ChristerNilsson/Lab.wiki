@@ -1,4 +1,5 @@
 * [Svelte](https://github.com/ChristerNilsson/Lab/tree/master/2019/104-Svelte-Playground/arkiv/022)
+  * [Try it!](https://christernilsson.github.io/Lab/2019/104-Svelte-Playground/arkiv/022/public)
 * [React](https://github.com/academind/react-redux-vs-context/tree/context)
   * [Youtube](https://www.youtube.com/watch?v=OvM4hIxrqAw)
   * [Redux](https://academind.com/learn/react/redux-vs-context-api/)
