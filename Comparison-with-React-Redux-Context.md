@@ -1,3 +1,5 @@
+I think Svelte is going to win this. Hands down.
+
 * [Svelte](https://github.com/ChristerNilsson/Lab/tree/master/2019/104-Svelte-Playground/arkiv/022)
   * [Try it!](https://christernilsson.github.io/Lab/2019/104-Svelte-Playground/arkiv/022/public)
 * [React](https://github.com/academind/react-redux-vs-context/tree/context) Change branch!
